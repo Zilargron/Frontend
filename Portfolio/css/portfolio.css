@@ -1,0 +1,58 @@
+/* ===== Reset Styles ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body Styles ===== */
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== Navbar Container ===== */
+nav {
+    width: 100%;
+    margin: 2.5rem 0;
+}
+
+/* ===== Navbar List ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 8rem;
+
+}
+
+/* ===== Navbar Links ===== */
+nav ul li a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    transition: color 0.4s ease;
+}
+
+/* ===== Navbar Links Hover & Focus ===== */
+nav ul li a:hover,
+nav ul li a:focus {
+    color: #1E90FF;
+    outline: none;
+}
+
+/* ===== Hero Container ===== */
+.container {
+    width: 69rem;
+    height: 30rem;
+    border: .02rem solid white;
+    background-color: transparent;
+    color: white;
+    box-sizing: border-box;
+    margin: 0 auto;
+    display: flex;
+    gap: 1rem;
+}
